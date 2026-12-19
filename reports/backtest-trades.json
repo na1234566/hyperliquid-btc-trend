@@ -1,0 +1,1746 @@
+{
+  "research_1x": [
+    {
+      "side": "long",
+      "qty": 0.0033,
+      "entry_time": 1728878400000,
+      "exit_time": 1729007999999,
+      "entry_price": 64292.856,
+      "exit_price": 64974.90052256955,
+      "pnl": 2.1542591972035035,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00287,
+      "entry_time": 1729267200000,
+      "exit_time": 1729526399999,
+      "entry_price": 68773.752,
+      "exit_price": 67015.47138263863,
+      "pnl": -5.132815853117793,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00345,
+      "entry_time": 1730145600000,
+      "exit_time": 1730246399999,
+      "entry_price": 69629.9232,
+      "exit_price": 72264.07410145788,
+      "pnl": 8.975630634987162,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00215,
+      "entry_time": 1731096000000,
+      "exit_time": 1731283199999,
+      "entry_price": 76991.3952,
+      "exit_price": 78810.92996522118,
+      "pnl": 3.8357501704841823,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00196,
+      "entry_time": 1731297600000,
+      "exit_time": 1731383999999,
+      "entry_price": 81710.3388,
+      "exit_price": 87117.93197392722,
+      "pnl": 10.522044604896347,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00147,
+      "entry_time": 1731945600000,
+      "exit_time": 1732463999999,
+      "entry_price": 92449.4862,
+      "exit_price": 96183.20239384696,
+      "pnl": 5.424937616571508,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00172,
+      "entry_time": 1732881600000,
+      "exit_time": 1733140800000,
+      "entry_price": 97358.4678,
+      "exit_price": 95145.967,
+      "pnl": -3.87914435445799,
+      "reason": "donchian_exit_long"
+    },
+    {
+      "side": "long",
+      "qty": 0.00181,
+      "entry_time": 1733356800000,
+      "exit_time": 1733385599999,
+      "entry_price": 98685.7332,
+      "exit_price": 102098.2995407268,
+      "pnl": 6.093586011739586,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00186,
+      "entry_time": 1734307200000,
+      "exit_time": 1734335999999,
+      "entry_price": 104664.9288,
+      "exit_price": 104628.0702,
+      "pnl": -0.15613069075738567,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00149,
+      "entry_time": 1735171200000,
+      "exit_time": 1735214399999,
+      "entry_price": 99460.8882,
+      "exit_price": 96009.47816822861,
+      "pnl": -5.206975302451168,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00213,
+      "entry_time": 1735574400000,
+      "exit_time": 1735588799999,
+      "entry_price": 92151.566,
+      "exit_price": 94568.60072565271,
+      "pnl": -5.238927969435793,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00275,
+      "entry_time": 1736136000000,
+      "exit_time": 1736251199999,
+      "entry_price": 99131.8224,
+      "exit_price": 100993.35995162168,
+      "pnl": 4.994248984019471,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00188,
+      "entry_time": 1736769600000,
+      "exit_time": 1736812799999,
+      "entry_price": 90862.8238,
+      "exit_price": 93591.13536906088,
+      "pnl": -5.208403850356685,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00165,
+      "entry_time": 1737086400000,
+      "exit_time": 1737187199999,
+      "entry_price": 101130.222,
+      "exit_price": 102784.72377438674,
+      "pnl": 2.6536102703356557,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00161,
+      "entry_time": 1737316800000,
+      "exit_time": 1737331199999,
+      "entry_price": 106466.289,
+      "exit_price": 103295.79968769112,
+      "pnl": -5.179325599691036,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00293,
+      "entry_time": 1739808000000,
+      "exit_time": 1739923199999,
+      "entry_price": 95639.8682,
+      "exit_price": 95025.89822791699,
+      "pnl": 1.6736403713897117,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00261,
+      "entry_time": 1740412800000,
+      "exit_time": 1740499199999,
+      "entry_price": 94286.139,
+      "exit_price": 89306.8578,
+      "pnl": 12.891033027513894,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0014,
+      "entry_time": 1741536000000,
+      "exit_time": 1741607999999,
+      "entry_price": 83056.3854,
+      "exit_price": 83072.99667708,
+      "pnl": -0.07559177581855409,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00116,
+      "entry_time": 1741636800000,
+      "exit_time": 1741723199999,
+      "entry_price": 79021.1926,
+      "exit_price": 83463.03973423227,
+      "pnl": -5.196110382450707,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00202,
+      "entry_time": 1742313600000,
+      "exit_time": 1742399999999,
+      "entry_price": 81601.6764,
+      "exit_price": 84137.19582540041,
+      "pnl": -5.198229950314131,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00251,
+      "entry_time": 1743148800000,
+      "exit_time": 1743436799999,
+      "entry_price": 85161.9642,
+      "exit_price": 83280.25967887268,
+      "pnl": 4.629013294722291,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00197,
+      "entry_time": 1743969600000,
+      "exit_time": 1744027199999,
+      "entry_price": 79602.0764,
+      "exit_price": 77040.96776110113,
+      "pnl": 4.977087200710572,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00322,
+      "entry_time": 1745208000000,
+      "exit_time": 1745265599999,
+      "entry_price": 87170.43059999999,
+      "exit_price": 87152.99651387999,
+      "pnl": -0.18242244925502332,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00239,
+      "entry_time": 1745337600000,
+      "exit_time": 1745423999999,
+      "entry_price": 90925.1814,
+      "exit_price": 92324.09348085613,
+      "pnl": 3.244105310707484,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00206,
+      "entry_time": 1745596800000,
+      "exit_time": 1746273600000,
+      "entry_price": 95027.0016,
+      "exit_price": 95928.8104,
+      "pnl": 1.768800120759198,
+      "reason": "donchian_exit_long"
+    },
+    {
+      "side": "long",
+      "qty": 0.00248,
+      "entry_time": 1746576000000,
+      "exit_time": 1746820799999,
+      "entry_price": 96831.3624,
+      "exit_price": 102362.08709040633,
+      "pnl": 13.60196114301482,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00221,
+      "entry_time": 1746921600000,
+      "exit_time": 1747065599999,
+      "entry_price": 104938.98359999999,
+      "exit_price": 102555.38077368306,
+      "pnl": -5.369753572339839,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00277,
+      "entry_time": 1747584000000,
+      "exit_time": 1747612799999,
+      "entry_price": 105602.1162,
+      "exit_price": 103709.70089680146,
+      "pnl": -5.3712645320278405,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00214,
+      "entry_time": 1747612800000,
+      "exit_time": 1747627199999,
+      "entry_price": 106519.2996,
+      "exit_price": 104093.10897113614,
+      "pnl": -5.292289609707858,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00234,
+      "entry_time": 1748966400000,
+      "exit_time": 1749052799999,
+      "entry_price": 106627.32119999999,
+      "exit_price": 104414.59239999176,
+      "pnl": -5.287733957816458,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00297,
+      "entry_time": 1749398400000,
+      "exit_time": 1749542399999,
+      "entry_price": 105961.188,
+      "exit_price": 109259.13808836105,
+      "pnl": 9.648886924377253,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00254,
+      "entry_time": 1750060800000,
+      "exit_time": 1750118399999,
+      "entry_price": 107133.4224,
+      "exit_price": 107111.99571552,
+      "pnl": -0.17685278968204038,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00337,
+      "entry_time": 1751198400000,
+      "exit_time": 1751299199999,
+      "entry_price": 108515.6988,
+      "exit_price": 106965.52892508978,
+      "pnl": -5.386285703062345,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00273,
+      "entry_time": 1751486400000,
+      "exit_time": 1751644799999,
+      "entry_price": 109638.9234,
+      "exit_price": 107742.4539827464,
+      "pnl": -5.309723113820122,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00268,
+      "entry_time": 1752091200000,
+      "exit_time": 1752206399999,
+      "entry_price": 111771.3498,
+      "exit_price": 115941.2988479655,
+      "pnl": 11.035638242136912,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00221,
+      "entry_time": 1752465600000,
+      "exit_time": 1752508799999,
+      "entry_price": 120899.175,
+      "exit_price": 121006.98007751281,
+      "pnl": 0.11790777961621642,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00241,
+      "entry_time": 1754568000000,
+      "exit_time": 1754927999999,
+      "entry_price": 116534.30219999999,
+      "exit_price": 120226.48932320981,
+      "pnl": 8.767785339264645,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00243,
+      "entry_time": 1755806400000,
+      "exit_time": 1755878399999,
+      "entry_price": 112127.57,
+      "exit_price": 114285.49664847889,
+      "pnl": -5.368732946388795,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00313,
+      "entry_time": 1758096000000,
+      "exit_time": 1758124799999,
+      "entry_price": 117133.42199999999,
+      "exit_price": 115461.35675146322,
+      "pnl": -5.396191548904543,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00252,
+      "entry_time": 1758168000000,
+      "exit_time": 1758297599999,
+      "entry_price": 117639.5232,
+      "exit_price": 115578.9348022633,
+      "pnl": -5.323749274362226,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00244,
+      "entry_time": 1759420800000,
+      "exit_time": 1759550399999,
+      "entry_price": 119913.978,
+      "exit_price": 121827.93877378,
+      "pnl": 4.53629721124958,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00133,
+      "entry_time": 1760630400000,
+      "exit_time": 1760731199999,
+      "entry_price": 108503.295,
+      "exit_price": 107357.02399028209,
+      "pnl": 1.4602872640666336,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00189,
+      "entry_time": 1761768000000,
+      "exit_time": 1761825599999,
+      "entry_price": 110658.8638,
+      "exit_price": 111452.286,
+      "pnl": -1.594358127242974,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00155,
+      "entry_time": 1761840000000,
+      "exit_time": 1761926399999,
+      "entry_price": 107731.4494,
+      "exit_price": 111051.12461783025,
+      "pnl": -5.222954747057833,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00188,
+      "entry_time": 1762185600000,
+      "exit_time": 1762315199999,
+      "entry_price": 105653.865,
+      "exit_price": 101635.35192091396,
+      "pnl": 7.468821080956666,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00173,
+      "entry_time": 1762977600000,
+      "exit_time": 1763380799999,
+      "entry_price": 101229.75,
+      "exit_price": 96012.92942747255,
+      "pnl": 8.950353524913194,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0016,
+      "entry_time": 1763409600000,
+      "exit_time": 1763481599999,
+      "entry_price": 91726.651,
+      "exit_price": 91744.9963302,
+      "pnl": -0.09540892567774079,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00161,
+      "entry_time": 1763582400000,
+      "exit_time": 1763611199999,
+      "entry_price": 88870.2224,
+      "exit_price": 92114.67347900676,
+      "pnl": -5.290303318136421,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00214,
+      "entry_time": 1764561600000,
+      "exit_time": 1764633599999,
+      "entry_price": 86296.7372,
+      "exit_price": 86199.25132037135,
+      "pnl": 0.12560990338380865,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00261,
+      "entry_time": 1765756800000,
+      "exit_time": 1765886399999,
+      "entry_price": 88111.3742,
+      "exit_price": 87118.45788845015,
+      "pnl": 2.4891909443551294,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00231,
+      "entry_time": 1766476800000,
+      "exit_time": 1766721600000,
+      "entry_price": 87516.4932,
+      "exit_price": 88804.7574,
+      "pnl": -3.0682028473173117,
+      "reason": "donchian_exit_short"
+    },
+    {
+      "side": "long",
+      "qty": 0.00292,
+      "entry_time": 1767643200000,
+      "exit_time": 1767729599999,
+      "entry_price": 94282.8528,
+      "exit_price": 92499.36993218756,
+      "pnl": -5.329314146103196,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00269,
+      "entry_time": 1768320000000,
+      "exit_time": 1768377599999,
+      "entry_price": 93453.68699999999,
+      "exit_price": 94702.7296895831,
+      "pnl": 3.2452871806893104,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00296,
+      "entry_time": 1769371200000,
+      "exit_time": 1769428799999,
+      "entry_price": 86432.71,
+      "exit_price": 88189.22104124134,
+      "pnl": -5.316740724501282,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0016,
+      "entry_time": 1770796800000,
+      "exit_time": 1770998400000,
+      "entry_price": 66987.5998,
+      "exit_price": 68676.7326,
+      "pnl": -2.7520597274720107,
+      "reason": "donchian_exit_short"
+    },
+    {
+      "side": "short",
+      "qty": 0.00217,
+      "entry_time": 1771444800000,
+      "exit_time": 1771689599999,
+      "entry_price": 66123.7726,
+      "exit_price": 68485.33016689736,
+      "pnl": -5.19145584507525,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00276,
+      "entry_time": 1771819200000,
+      "exit_time": 1771963199999,
+      "entry_price": 64889.0196,
+      "exit_price": 64317.093265930314,
+      "pnl": 1.4986348521960458,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00219,
+      "entry_time": 1772913600000,
+      "exit_time": 1773071999999,
+      "entry_price": 67039.5894,
+      "exit_price": 69375.01089998553,
+      "pnl": -5.182942158210252,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0024,
+      "entry_time": 1773705600000,
+      "exit_time": 1773835199999,
+      "entry_price": 74868.9708,
+      "exit_price": 72745.73519336208,
+      "pnl": -5.174330849939825,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0026,
+      "entry_time": 1774180800000,
+      "exit_time": 1774267199999,
+      "entry_price": 68160.3652,
+      "exit_price": 70109.39680085052,
+      "pnl": -5.149510156468342,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0022,
+      "entry_time": 1774612800000,
+      "exit_time": 1774843199999,
+      "entry_price": 66661.66500000001,
+      "exit_price": 66674.997333,
+      "pnl": -0.09533937995966665,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0029,
+      "entry_time": 1775937600000,
+      "exit_time": 1775966399999,
+      "entry_price": 73672.7316,
+      "exit_price": 71935.10259269761,
+      "pnl": -5.132999430060385,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00254,
+      "entry_time": 1776124800000,
+      "exit_time": 1776196799999,
+      "entry_price": 74401.8774,
+      "exit_price": 74386.99702452,
+      "pnl": -0.12282049131823355,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00239,
+      "entry_time": 1776873600000,
+      "exit_time": 1776945599999,
+      "entry_price": 79239.84479999999,
+      "exit_price": 77143.94652222704,
+      "pnl": -5.092165198362016,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00344,
+      "entry_time": 1777262400000,
+      "exit_time": 1777276799999,
+      "entry_price": 79076.8122,
+      "exit_price": 77623.07808781575,
+      "pnl": -5.121005870793749,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00307,
+      "entry_time": 1777651200000,
+      "exit_time": 1777895999999,
+      "entry_price": 78428.6826,
+      "exit_price": 78969.71004727216,
+      "pnl": 1.5518576086952396,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00264,
+      "entry_time": 1777953600000,
+      "exit_time": 1778111999999,
+      "entry_price": 80866.17,
+      "exit_price": 80915.24877775005,
+      "pnl": 0.033440657712169725,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00348,
+      "entry_time": 1778457600000,
+      "exit_time": 1778471999999,
+      "entry_price": 82181.433,
+      "exit_price": 80748.01208204533,
+      "pnl": -5.114756181402749,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00304,
+      "entry_time": 1779926400000,
+      "exit_time": 1780070399999,
+      "entry_price": 74405.116,
+      "exit_price": 74186.0416719341,
+      "pnl": 0.5644994523131104,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00365,
+      "entry_time": 1780315200000,
+      "exit_time": 1780444799999,
+      "entry_price": 72441.5088,
+      "exit_price": 67713.65554088439,
+      "pnl": 17.145444716546077,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00258,
+      "entry_time": 1781798400000,
+      "exit_time": 1781971199999,
+      "entry_price": 62325.532400000004,
+      "exit_price": 64274.847090511044,
+      "pnl": -5.103854998990569,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00322,
+      "entry_time": 1782201600000,
+      "exit_time": 1782345599999,
+      "entry_price": 62838.4298,
+      "exit_price": 60614.65941107497,
+      "pnl": 7.072710010851937,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00298,
+      "entry_time": 1782835200000,
+      "exit_time": 1782921599999,
+      "entry_price": 58344.3288,
+      "exit_price": 60032.235187902355,
+      "pnl": -5.110464263335987,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00369,
+      "entry_time": 1784563200000,
+      "exit_time": 1784735999999,
+      "entry_price": 65577.1128,
+      "exit_price": 65563.99737744,
+      "pnl": -0.15726492689165364,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00237,
+      "entry_time": 1788451200000,
+      "exit_time": 1788537599999,
+      "entry_price": 81327.2622,
+      "exit_price": 79215.46141029197,
+      "pnl": -5.089451161202094,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00247,
+      "entry_time": 1789761600000,
+      "exit_time": 1790049599999,
+      "entry_price": 81243.2454,
+      "exit_price": 85454.41067965768,
+      "pnl": 10.306595663284035,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00269,
+      "entry_time": 1790928000000,
+      "exit_time": 1790971199999,
+      "entry_price": 86092.215,
+      "exit_price": 84219.67322529126,
+      "pnl": -5.13908528840571,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00419,
+      "entry_time": 1791734400000,
+      "exit_time": 1791820799999,
+      "entry_price": 83884.7736,
+      "exit_price": 82681.70710472624,
+      "pnl": -5.196744973943003,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0032,
+      "entry_time": 1792584000000,
+      "exit_time": 1792641599999,
+      "entry_price": 83504.6976,
+      "exit_price": 83487.99666048,
+      "pnl": -0.173665721655092,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00312,
+      "entry_time": 1792857600000,
+      "exit_time": 1793145600000,
+      "entry_price": 79770.0428,
+      "exit_price": 80905.1778,
+      "pnl": -3.655212069631229,
+      "reason": "donchian_exit_short"
+    },
+    {
+      "side": "short",
+      "qty": 0.00317,
+      "entry_time": 1794182400000,
+      "exit_time": 1794412799999,
+      "entry_price": 74805.03600000001,
+      "exit_price": 74237.5915292549,
+      "pnl": 1.6928990479454973,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00259,
+      "entry_time": 1794499200000,
+      "exit_time": 1794571199999,
+      "entry_price": 71686.65980000001,
+      "exit_price": 69396.31059035569,
+      "pnl": 5.851123052985735,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00208,
+      "entry_time": 1795017600000,
+      "exit_time": 1795262399999,
+      "entry_price": 63093.3788,
+      "exit_price": 57974.592599999996,
+      "pnl": 10.592811077326404,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.002,
+      "entry_time": 1795593600000,
+      "exit_time": 1795665599999,
+      "entry_price": 58685.2606,
+      "exit_price": 61208.25645823363,
+      "pnl": -5.101079147279662,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00236,
+      "entry_time": 1796068800000,
+      "exit_time": 1796097599999,
+      "entry_price": 58066.3844,
+      "exit_price": 60194.556776082216,
+      "pnl": -5.086413426850223,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00209,
+      "entry_time": 1796284800000,
+      "exit_time": 1796313599999,
+      "entry_price": 56138.770000000004,
+      "exit_price": 54273.66427110383,
+      "pnl": 3.847026592146032,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00263,
+      "entry_time": 1797321600000,
+      "exit_time": 1797350399999,
+      "entry_price": 44100.1782,
+      "exit_price": 46006.797868098954,
+      "pnl": -5.06885877237714,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00217,
+      "entry_time": 1797436800000,
+      "exit_time": 1797479999999,
+      "entry_price": 42816.435,
+      "exit_price": 45106.01025795747,
+      "pnl": -5.012424328784603,
+      "reason": "stop"
+    }
+  ],
+  "small_size": [
+    {
+      "side": "long",
+      "qty": 0.00033,
+      "entry_time": 1728878400000,
+      "exit_time": 1729007999999,
+      "entry_price": 64292.856,
+      "exit_price": 64974.90052256955,
+      "pnl": 0.2154259197203503,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00028,
+      "entry_time": 1729267200000,
+      "exit_time": 1729526399999,
+      "entry_price": 68773.752,
+      "exit_price": 67015.47138263863,
+      "pnl": -0.5007625222553944,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00034,
+      "entry_time": 1730145600000,
+      "exit_time": 1730246399999,
+      "entry_price": 69629.9232,
+      "exit_price": 72264.07410145788,
+      "pnl": 0.8845549031581552,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00021,
+      "entry_time": 1731096000000,
+      "exit_time": 1731283199999,
+      "entry_price": 76991.3952,
+      "exit_price": 78810.92996522118,
+      "pnl": 0.3746546678147341,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00019,
+      "entry_time": 1731297600000,
+      "exit_time": 1731383999999,
+      "entry_price": 81710.3388,
+      "exit_price": 87117.93197392722,
+      "pnl": 1.0199941198624012,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00014,
+      "entry_time": 1731945600000,
+      "exit_time": 1732463999999,
+      "entry_price": 92449.4862,
+      "exit_price": 96183.20239384696,
+      "pnl": 0.5166607253877628,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00017,
+      "entry_time": 1732881600000,
+      "exit_time": 1733140800000,
+      "entry_price": 97358.4678,
+      "exit_price": 95145.967,
+      "pnl": -0.3834038024754991,
+      "reason": "donchian_exit_long"
+    },
+    {
+      "side": "long",
+      "qty": 0.00018,
+      "entry_time": 1733356800000,
+      "exit_time": 1733385599999,
+      "entry_price": 98685.7332,
+      "exit_price": 102098.2995407268,
+      "pnl": 0.6059919790680253,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00018,
+      "entry_time": 1734307200000,
+      "exit_time": 1734335999999,
+      "entry_price": 104664.9288,
+      "exit_price": 104628.0702,
+      "pnl": -0.015109421686198613,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00014,
+      "entry_time": 1735171200000,
+      "exit_time": 1735214399999,
+      "entry_price": 99460.8882,
+      "exit_price": 96009.47816822861,
+      "pnl": -0.4892460015725928,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00021,
+      "entry_time": 1735574400000,
+      "exit_time": 1735588799999,
+      "entry_price": 92151.566,
+      "exit_price": 94568.60072565271,
+      "pnl": -0.5165140251556417,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00025,
+      "entry_time": 1736136000000,
+      "exit_time": 1736251199999,
+      "entry_price": 99131.8224,
+      "exit_price": 100993.35995162168,
+      "pnl": 0.454022634910861,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00018,
+      "entry_time": 1736769600000,
+      "exit_time": 1736812799999,
+      "entry_price": 90862.8238,
+      "exit_price": 93591.13536906088,
+      "pnl": -0.4986769643958529,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00016,
+      "entry_time": 1737086400000,
+      "exit_time": 1737187199999,
+      "entry_price": 101130.222,
+      "exit_price": 102784.72377438674,
+      "pnl": 0.2573197837901242,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00016,
+      "entry_time": 1737316800000,
+      "exit_time": 1737331199999,
+      "entry_price": 106466.289,
+      "exit_price": 103295.79968769112,
+      "pnl": -0.5147155875469352,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00026,
+      "entry_time": 1739808000000,
+      "exit_time": 1739923199999,
+      "entry_price": 95639.8682,
+      "exit_price": 95025.89822791699,
+      "pnl": 0.1485141626489164,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00026,
+      "entry_time": 1740412800000,
+      "exit_time": 1740499199999,
+      "entry_price": 94286.139,
+      "exit_price": 89306.8578,
+      "pnl": 1.2841642096373993,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00014,
+      "entry_time": 1741536000000,
+      "exit_time": 1741607999999,
+      "entry_price": 83056.3854,
+      "exit_price": 83072.99667708,
+      "pnl": -0.007559177581855407,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0002,
+      "entry_time": 1742313600000,
+      "exit_time": 1742399999999,
+      "entry_price": 81601.6764,
+      "exit_price": 84137.19582540041,
+      "pnl": -0.5146762327043694,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00025,
+      "entry_time": 1743148800000,
+      "exit_time": 1743436799999,
+      "entry_price": 85161.9642,
+      "exit_price": 83280.25967887268,
+      "pnl": 0.4610571010679573,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00019,
+      "entry_time": 1743969600000,
+      "exit_time": 1744027199999,
+      "entry_price": 79602.0764,
+      "exit_price": 77040.96776110113,
+      "pnl": 0.4800236386472125,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00028,
+      "entry_time": 1745208000000,
+      "exit_time": 1745265599999,
+      "entry_price": 87170.43059999999,
+      "exit_price": 87152.99651387999,
+      "pnl": -0.015862821674349853,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00024,
+      "entry_time": 1745337600000,
+      "exit_time": 1745423999999,
+      "entry_price": 90925.1814,
+      "exit_price": 92324.09348085613,
+      "pnl": 0.32576789730953815,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0002,
+      "entry_time": 1745596800000,
+      "exit_time": 1746273600000,
+      "entry_price": 95027.0016,
+      "exit_price": 95928.8104,
+      "pnl": 0.1717281670639998,
+      "reason": "donchian_exit_long"
+    },
+    {
+      "side": "long",
+      "qty": 0.00024,
+      "entry_time": 1746576000000,
+      "exit_time": 1746820799999,
+      "entry_price": 96831.3624,
+      "exit_price": 102362.08709040633,
+      "pnl": 1.3163188202917566,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00022,
+      "entry_time": 1746921600000,
+      "exit_time": 1747065599999,
+      "entry_price": 104938.98359999999,
+      "exit_price": 102555.38077368306,
+      "pnl": -0.5345456044863188,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00023,
+      "entry_time": 1747584000000,
+      "exit_time": 1747612799999,
+      "entry_price": 105602.1162,
+      "exit_price": 103709.70089680146,
+      "pnl": -0.44598947377848497,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00021,
+      "entry_time": 1747612800000,
+      "exit_time": 1747627199999,
+      "entry_price": 106519.2996,
+      "exit_price": 104093.10897113614,
+      "pnl": -0.5193368308591823,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00023,
+      "entry_time": 1748966400000,
+      "exit_time": 1749052799999,
+      "entry_price": 106627.32119999999,
+      "exit_price": 104414.59239999176,
+      "pnl": -0.5197345343152929,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00023,
+      "entry_time": 1749398400000,
+      "exit_time": 1749542399999,
+      "entry_price": 105961.188,
+      "exit_price": 109259.13808836105,
+      "pnl": 0.7472201995308985,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00023,
+      "entry_time": 1750060800000,
+      "exit_time": 1750118399999,
+      "entry_price": 107133.4224,
+      "exit_price": 107111.99571552,
+      "pnl": -0.01601422898695641,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00023,
+      "entry_time": 1751198400000,
+      "exit_time": 1751299199999,
+      "entry_price": 108515.6988,
+      "exit_price": 106965.52892508978,
+      "pnl": -0.36761000347309775,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00022,
+      "entry_time": 1751486400000,
+      "exit_time": 1751644799999,
+      "entry_price": 109638.9234,
+      "exit_price": 107742.4539827464,
+      "pnl": -0.4278897747400831,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00022,
+      "entry_time": 1752091200000,
+      "exit_time": 1752206399999,
+      "entry_price": 111771.3498,
+      "exit_price": 115941.2988479655,
+      "pnl": 0.9059106019664629,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0002,
+      "entry_time": 1752465600000,
+      "exit_time": 1752508799999,
+      "entry_price": 120899.175,
+      "exit_price": 121006.98007751281,
+      "pnl": 0.010670387295585197,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00021,
+      "entry_time": 1754568000000,
+      "exit_time": 1754927999999,
+      "entry_price": 116534.30219999999,
+      "exit_price": 120226.48932320981,
+      "pnl": 0.763997892633019,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00022,
+      "entry_time": 1755806400000,
+      "exit_time": 1755878399999,
+      "entry_price": 112127.57,
+      "exit_price": 114285.49664847889,
+      "pnl": -0.48605812683355354,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00021,
+      "entry_time": 1758096000000,
+      "exit_time": 1758124799999,
+      "entry_price": 117133.42199999999,
+      "exit_price": 115461.35675146322,
+      "pnl": -0.36204480040573617,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00021,
+      "entry_time": 1758168000000,
+      "exit_time": 1758297599999,
+      "entry_price": 117639.5232,
+      "exit_price": 115578.9348022633,
+      "pnl": -0.44364577286351886,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0002,
+      "entry_time": 1759420800000,
+      "exit_time": 1759550399999,
+      "entry_price": 119913.978,
+      "exit_price": 121827.93877378,
+      "pnl": 0.37182764026635906,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00013,
+      "entry_time": 1760630400000,
+      "exit_time": 1760731199999,
+      "entry_price": 108503.295,
+      "exit_price": 107357.02399028209,
+      "pnl": 0.14273484535989653,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00019,
+      "entry_time": 1761768000000,
+      "exit_time": 1761825599999,
+      "entry_price": 110658.8638,
+      "exit_price": 111452.286,
+      "pnl": -0.1602793884529974,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00015,
+      "entry_time": 1761840000000,
+      "exit_time": 1761926399999,
+      "entry_price": 107731.4494,
+      "exit_price": 111051.12461783025,
+      "pnl": -0.5054472335862419,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00018,
+      "entry_time": 1762185600000,
+      "exit_time": 1762315199999,
+      "entry_price": 105653.865,
+      "exit_price": 101635.35192091396,
+      "pnl": 0.7150998907298936,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00017,
+      "entry_time": 1762977600000,
+      "exit_time": 1763380799999,
+      "entry_price": 101229.75,
+      "exit_price": 96012.92942747255,
+      "pnl": 0.8795145082284642,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00016,
+      "entry_time": 1763409600000,
+      "exit_time": 1763481599999,
+      "entry_price": 91726.651,
+      "exit_price": 91744.9963302,
+      "pnl": -0.009540892567774078,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00016,
+      "entry_time": 1763582400000,
+      "exit_time": 1763611199999,
+      "entry_price": 88870.2224,
+      "exit_price": 92114.67347900676,
+      "pnl": -0.5257444291315698,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00021,
+      "entry_time": 1764561600000,
+      "exit_time": 1764633599999,
+      "entry_price": 86296.7372,
+      "exit_price": 86199.25132037135,
+      "pnl": 0.012326205472242904,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00026,
+      "entry_time": 1765756800000,
+      "exit_time": 1765886399999,
+      "entry_price": 88111.3742,
+      "exit_price": 87118.45788845015,
+      "pnl": 0.24796538143001293,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00023,
+      "entry_time": 1766476800000,
+      "exit_time": 1766721600000,
+      "entry_price": 87516.4932,
+      "exit_price": 88804.7574,
+      "pnl": -0.30549205839090116,
+      "reason": "donchian_exit_short"
+    },
+    {
+      "side": "long",
+      "qty": 0.00026,
+      "entry_time": 1767643200000,
+      "exit_time": 1767729599999,
+      "entry_price": 94282.8528,
+      "exit_price": 92499.36993218756,
+      "pnl": -0.47452797191329826,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00026,
+      "entry_time": 1768320000000,
+      "exit_time": 1768377599999,
+      "entry_price": 93453.68699999999,
+      "exit_price": 94702.7296895831,
+      "pnl": 0.31367087991792586,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00028,
+      "entry_time": 1769371200000,
+      "exit_time": 1769428799999,
+      "entry_price": 86432.71,
+      "exit_price": 88189.22104124134,
+      "pnl": -0.5029349333987699,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00016,
+      "entry_time": 1770796800000,
+      "exit_time": 1770998400000,
+      "entry_price": 66987.5998,
+      "exit_price": 68676.7326,
+      "pnl": -0.27520597274720104,
+      "reason": "donchian_exit_short"
+    },
+    {
+      "side": "short",
+      "qty": 0.00021,
+      "entry_time": 1771444800000,
+      "exit_time": 1771689599999,
+      "entry_price": 66123.7726,
+      "exit_price": 68485.33016689736,
+      "pnl": -0.5023989527492178,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00027,
+      "entry_time": 1771819200000,
+      "exit_time": 1771963199999,
+      "entry_price": 64889.0196,
+      "exit_price": 64317.093265930314,
+      "pnl": 0.1466055833670045,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00022,
+      "entry_time": 1772913600000,
+      "exit_time": 1773071999999,
+      "entry_price": 67039.5894,
+      "exit_price": 69375.01089998553,
+      "pnl": -0.5206608560759157,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00024,
+      "entry_time": 1773705600000,
+      "exit_time": 1773835199999,
+      "entry_price": 74868.9708,
+      "exit_price": 72745.73519336208,
+      "pnl": -0.5174330849939826,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00026,
+      "entry_time": 1774180800000,
+      "exit_time": 1774267199999,
+      "entry_price": 68160.3652,
+      "exit_price": 70109.39680085052,
+      "pnl": -0.5149510156468341,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00022,
+      "entry_time": 1774612800000,
+      "exit_time": 1774843199999,
+      "entry_price": 66661.66500000001,
+      "exit_price": 66674.997333,
+      "pnl": -0.009533937995966664,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00029,
+      "entry_time": 1775937600000,
+      "exit_time": 1775966399999,
+      "entry_price": 73672.7316,
+      "exit_price": 71935.10259269761,
+      "pnl": -0.5132999430060385,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00025,
+      "entry_time": 1776124800000,
+      "exit_time": 1776196799999,
+      "entry_price": 74401.8774,
+      "exit_price": 74386.99702452,
+      "pnl": -0.012088631035259211,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00024,
+      "entry_time": 1776873600000,
+      "exit_time": 1776945599999,
+      "entry_price": 79239.84479999999,
+      "exit_price": 77143.94652222704,
+      "pnl": -0.5113471328899095,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00031,
+      "entry_time": 1777262400000,
+      "exit_time": 1777276799999,
+      "entry_price": 79076.8122,
+      "exit_price": 77623.07808781575,
+      "pnl": -0.46148599417036695,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0003,
+      "entry_time": 1777651200000,
+      "exit_time": 1777895999999,
+      "entry_price": 78428.6826,
+      "exit_price": 78969.71004727216,
+      "pnl": 0.1516473233252677,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00026,
+      "entry_time": 1777953600000,
+      "exit_time": 1778111999999,
+      "entry_price": 80866.17,
+      "exit_price": 80915.24877775005,
+      "pnl": 0.003293398108016715,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.0003,
+      "entry_time": 1778457600000,
+      "exit_time": 1778471999999,
+      "entry_price": 82181.433,
+      "exit_price": 80748.01208204533,
+      "pnl": -0.44092725701747837,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0003,
+      "entry_time": 1779926400000,
+      "exit_time": 1780070399999,
+      "entry_price": 74405.116,
+      "exit_price": 74186.0416719341,
+      "pnl": 0.05570718279405694,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00034,
+      "entry_time": 1780315200000,
+      "exit_time": 1780444799999,
+      "entry_price": 72441.5088,
+      "exit_price": 67713.65554088439,
+      "pnl": 1.5971099188015525,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00025,
+      "entry_time": 1781798400000,
+      "exit_time": 1781971199999,
+      "entry_price": 62325.532400000004,
+      "exit_price": 64274.847090511044,
+      "pnl": -0.4945595929254427,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00032,
+      "entry_time": 1782201600000,
+      "exit_time": 1782345599999,
+      "entry_price": 62838.4298,
+      "exit_price": 60614.65941107497,
+      "pnl": 0.7028780135008136,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0003,
+      "entry_time": 1782835200000,
+      "exit_time": 1782921599999,
+      "entry_price": 58344.3288,
+      "exit_price": 60032.235187902355,
+      "pnl": -0.5144762681210725,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00037,
+      "entry_time": 1784563200000,
+      "exit_time": 1784735999999,
+      "entry_price": 65577.1128,
+      "exit_price": 65563.99737744,
+      "pnl": -0.015769111910545214,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00023,
+      "entry_time": 1788451200000,
+      "exit_time": 1788537599999,
+      "entry_price": 81327.2622,
+      "exit_price": 79215.46141029197,
+      "pnl": -0.4939129818888108,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00024,
+      "entry_time": 1789761600000,
+      "exit_time": 1790049599999,
+      "entry_price": 81243.2454,
+      "exit_price": 85454.41067965768,
+      "pnl": 1.0014505907644407,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00027,
+      "entry_time": 1790928000000,
+      "exit_time": 1790971199999,
+      "entry_price": 86092.215,
+      "exit_price": 84219.67322529126,
+      "pnl": -0.5158189694682311,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00029,
+      "entry_time": 1791734400000,
+      "exit_time": 1791820799999,
+      "entry_price": 83884.7736,
+      "exit_price": 82681.70710472624,
+      "pnl": -0.3596792464065563,
+      "reason": "stop"
+    },
+    {
+      "side": "long",
+      "qty": 0.00029,
+      "entry_time": 1792584000000,
+      "exit_time": 1792641599999,
+      "entry_price": 83504.6976,
+      "exit_price": 83487.99666048,
+      "pnl": -0.01573845602499271,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00031,
+      "entry_time": 1792857600000,
+      "exit_time": 1793145600000,
+      "entry_price": 79770.0428,
+      "exit_price": 80905.1778,
+      "pnl": -0.36317812230310287,
+      "reason": "donchian_exit_short"
+    },
+    {
+      "side": "short",
+      "qty": 0.00031,
+      "entry_time": 1794182400000,
+      "exit_time": 1794412799999,
+      "entry_price": 74805.03600000001,
+      "exit_price": 74237.5915292549,
+      "pnl": 0.16555164191265115,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00026,
+      "entry_time": 1794499200000,
+      "exit_time": 1794571199999,
+      "entry_price": 71686.65980000001,
+      "exit_price": 69396.31059035569,
+      "pnl": 0.5873714261684522,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0002,
+      "entry_time": 1795017600000,
+      "exit_time": 1795262399999,
+      "entry_price": 63093.3788,
+      "exit_price": 57974.592599999996,
+      "pnl": 1.0185395266660007,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.0002,
+      "entry_time": 1795593600000,
+      "exit_time": 1795665599999,
+      "entry_price": 58685.2606,
+      "exit_price": 61208.25645823363,
+      "pnl": -0.5101079147279662,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00023,
+      "entry_time": 1796068800000,
+      "exit_time": 1796097599999,
+      "entry_price": 58066.3844,
+      "exit_price": 60194.556776082216,
+      "pnl": -0.49570978312523356,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00021,
+      "entry_time": 1796284800000,
+      "exit_time": 1796313599999,
+      "entry_price": 56138.770000000004,
+      "exit_price": 54273.66427110383,
+      "pnl": 0.3865433417945774,
+      "reason": "stop"
+    },
+    {
+      "side": "short",
+      "qty": 0.00026,
+      "entry_time": 1797321600000,
+      "exit_time": 1797350399999,
+      "entry_price": 44100.1782,
+      "exit_price": 46006.797868098954,
+      "pnl": -0.5011039090562952,
+      "reason": "stop"
+    }
+  ]
+}

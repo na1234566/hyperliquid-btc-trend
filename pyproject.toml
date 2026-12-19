@@ -1,0 +1,26 @@
+[project]
+name = "hyperliquid-btc-trend"
+version = "0.1.0"
+description = "Small 1x BTC perpetual trend strategy for Hyperliquid"
+requires-python = ">=3.11"
+dependencies = [
+  "hyperliquid-python-sdk>=0.18.0",
+  "eth-account>=0.13.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+hltrend = "hltrend.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
